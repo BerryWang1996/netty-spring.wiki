@@ -10,7 +10,7 @@
 
 1 使用方式
 
-1.1 启动与配置
+1.1 [启动与配置](https://github.com/BerryWang1996/netty-spring/wiki/1.1-%E5%90%AF%E5%8A%A8%E4%B8%8E%E9%85%8D%E7%BD%AE)
 
 1.2 mvc
 
