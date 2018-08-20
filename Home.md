@@ -1,6 +1,6 @@
-# 介绍
+# netty-spring
 
-## netty-spring
+## 介绍
 
 本项目是基于Netty和Spring进行开发，Netty是一个高性能的异步事件驱动的网络应用程序框架。作者将高性能的Netty与spring进行整合，学习Netty同时也希望能做出性能高效与使用便捷的框架。
 
